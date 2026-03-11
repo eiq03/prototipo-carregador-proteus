@@ -1,4 +1,4 @@
-# Prototipo de Carregador
+<img width="1535" height="878" alt="image" src="https://github.com/user-attachments/assets/9fc930b7-a9cc-4452-8083-44bfdeb5f827" /># Prototipo de Carregador
 
 Este repositório contém o projeto completo de um **Prototipo de Carregador**, desenvolvido como um protótipo para carregadores ou alimentadores estáveis de baixa potência.
 
@@ -18,6 +18,8 @@ O objetivo deste circuito é receber a tensão vinda de um transformador e entre
 6.  **Sinalização - R1 + D1:** O resistor de **100Ω** limita a corrente para o LED indicador de funcionamento.
 7.  **Saída (DC) - J2:** Terminal de saída para conexão da carga final.
 
+<img width="1457" height="837" alt="image" src="https://github.com/user-attachments/assets/72fc120a-aa61-4066-968c-0babcaf8f2ae" />
+
 ---
 
 ## 📐 Especificações da PCB
@@ -27,6 +29,9 @@ O layout foi desenvolvido no software **Proteus**:
 * **Dimensões:** 80mm x 40mm.
 * **Camada:** Single Layer (Bottom Copper).
 * **Fluxo Lógico:** Componentes organizados da esquerda para a direita (Entrada -> Processamento -> Saída).
+
+<img width="1511" height="888" alt="image" src="https://github.com/user-attachments/assets/57130e63-2813-49d1-b429-6cdb06e26c7a" />
+
 
 ---
 
@@ -42,3 +47,6 @@ O layout foi desenvolvido no software **Proteus**:
 | **R1** | Resistor | 100Ω (Limitador do LED) | 1 |
 | **D1** | LED Indicador | LED 5mm (Indicador de Power) | 1 |
 | **J2** | Conector de Saída | Bloco de Terminais (12V DC Output) | 1 |
+
+<img width="1535" height="878" alt="image" src="https://github.com/user-attachments/assets/be9d1a3a-9116-42c9-b850-196057e41cbf" />
+
