@@ -1,5 +1,3 @@
-<img width="1535" height="878" alt="image" src="https://github.com/user-attachments/assets/9fc930b7-a9cc-4452-8083-44bfdeb5f827" /># Prototipo de Carregador
-
 Este repositório contém o projeto completo de um **Prototipo de Carregador**, desenvolvido como um protótipo para carregadores ou alimentadores estáveis de baixa potência.
 
 ## 📌 Descrição do Projeto
